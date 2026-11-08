@@ -7,7 +7,7 @@
 #+TITLE: Shubhamkar Ayare (digikar)
 
 #+html: <nav>
-*HOME* | [[file:ai-cogsci.html][AI and CogSci]] | [[file:common-lisp-and-emacs.html][Common Lisp and Emacs]] | [[file:academic-history.html][Academic History]] | [[file:miscellaneous.html][Miscellaneous]] 
+*HOME* | [[file:ai-cogsci.html][AI and CogSci]] | [[file:common-lisp-and-emacs.html][Common Lisp and Emacs]] | [[file:academic-history.html][Academic History]] | [[file:miscellaneous.html][Miscellaneous]]
 #+html: </nav>
 
 -----
@@ -16,9 +16,24 @@
 <div id='profile-pic'><img src='profile-pic.jpg'/></div>
 #+end_export
 
-I am Shubhamkar Ayare. I'm a doctoral student in Cognitive Science, and also an open source developer focusing on Common Lisp.
+* Shubhamkar Ayare
 
-As a doctoral student, I'm pursuing my PhD at Central European University in Vienna, Austria. Under Prof. Jonathan Kominsky, my doctoral studies are motivated by Causal Representation Learning with links to Causal Selection Judgments and Theories of Actual Causation.
+I'm a doctoral student in Cognitive Science, and also an open source developer enthusiastic about Common Lisp.
+
+** As a doctoral student in Cognitive Science
+
+I'm pursuing my PhD at Central European University in Vienna, Austria, under Prof. Jonathan Kominsky. Broadly, I study causal representations, with links to causal selection judgments, actual causation, and intuitive physics.
+
+#+begin_quote
+*Upcoming Conferences*
+- [[https://www.accs2026.com/][ACCS 2026]] (Hyderabad, India)
+
+*Recent Past Conferences*
+- [[https://espp2026.sites.uu.nl/][ESPP 2026]] (Utrecht, Netherlands)
+- [[https://www.easp.eu/news/itm/easp_small_group_meeting_counter-2119.html][EASP Small Group Meeting on Counterfactauls]] (Groningen, Netherlands)
+#+end_quote
+
+I also take an interest in reading about cognition, philosophy, and vision science. My reading list is better summarized by a bipartite graph: https://digikar.online/references/
 
 #+begin_quote
 *Prior Education*
@@ -26,11 +41,13 @@ As a doctoral student, I'm pursuing my PhD at Central European University in Vie
 - 2017-21: B. Tech. Computer Science - IIT Bombay
 #+end_quote
 
-During my undergraduate days in Computer Science, I stumbled upon Common Lisp. I continue to be enthusiastic about it for its expressivity, interactivity, and performance. These days, I als have a primitive [[https://moonli-lang.github.io/][transpiler from algol-syntax to Common Lisp]]. (See [[file:common-lisp-and-emacs.html][Common Lisp and Emacs]].)
-
 I had previously attempted an online forum for cognitive science, but it has since been [[file:cogscilounge.html][archived]].
 
-* Contact
+** Open Source and Common Lisp
+
+I stumbled upon Common Lisp during my undergraduate days in Computer Science. I continue to be enthusiastic about it for its expressivity, interactivity, and performance. These days, I also have a primitive [[https://moonli-lang.github.io/][transpiler from algol-syntax to Common Lisp]] as well as a [[https://prefix.dev/common-lisp/common-lisp/][Common Lisp channel at prefix.dev]].
+
+** Contact
 
 Email: shubhamayare[at]yahoo[dot]co[dot]in.
 
@@ -44,7 +61,7 @@ Please enable javascript for random quotes from anime.
 
 /Ideas are dime a dozen. Tell me your trials, your learnings, and the assumptions behind them./
 
-/Say not just what's wrong with things, but also how they can be made right./ 
+/Say not just what's wrong with things, but also how they can be made right./
 
 [[https://digikar99.github.io/microblog/][Blog]] | [[https://primal.net/p/npub14f2lywp9dyrnl3exttjly0y3alqsuykeqveqz26mtwg6pu5e2s9scmfr5q][Nostr]] | [[https://github.com/digikar99][Github]] | [[https://www.linkedin.com/in/shubhamkar-a-9583b7133/][LinkedIn]]
 
